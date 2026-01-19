@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-15T00:16:38 IST" name="Default suite" finished-at="2025-07-15T00:16:55 IST" duration-ms="16226">
+    <groups>
+    </groups>
+    <test started-at="2025-07-15T00:16:38 IST" name="Default test" finished-at="2025-07-15T00:16:55 IST" duration-ms="16226">
+      <class name="tests.ui.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:tests.ui.LoginTest@54361a9]" started-at="2025-07-15T00:16:38 IST" name="setUp" finished-at="2025-07-15T00:16:52 IST" duration-ms="13060" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void tests.ui.LoginTest.testinvalidLoginFailure()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testinvalidLoginFailure()[pri:0, instance:tests.ui.LoginTest@54361a9]" started-at="2025-07-15T00:16:52 IST" name="testinvalidLoginFailure" finished-at="2025-07-15T00:16:53 IST" duration-ms="1881" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testinvalidLoginFailure -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.ui.LoginTest@54361a9]" started-at="2025-07-15T00:16:53 IST" name="tearDown" finished-at="2025-07-15T00:16:55 IST" duration-ms="1137" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testinvalidLoginFailure status=SUCCESS method=LoginTest.testinvalidLoginFailure()[pri:0, instance:tests.ui.LoginTest@54361a9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ui.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

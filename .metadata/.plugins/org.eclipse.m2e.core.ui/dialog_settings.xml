@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenModuleWizardParentPage">
+		<list key="moduleName">
+			<item value="NasruModule1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="hii"/>
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="Abc.abc"/>
+			<item value="CodersNest.CN_sheet"/>
+			<item value="rahulshetty.ExtentReport"/>
+			<item value="CN.ExtentReports"/>
+			<item value="CN"/>
+			<item value="hss"/>
+			<item value="NasruModule1"/>
+			<item value="org.NasruModule1"/>
+		</list>
+		<list key="groupId">
+			<item value="Abc"/>
+			<item value="CodersNest"/>
+			<item value="rahulshetty"/>
+			<item value="CN"/>
+			<item value="hss"/>
+			<item value="NasruModule1"/>
+		</list>
+		<list key="artifactId">
+			<item value="abc"/>
+			<item value="CN_sheet"/>
+			<item value="ExtentReport"/>
+			<item value="ExtentReports"/>
+			<item value="cnSheet"/>
+			<item value="EserviceProPractise"/>
+			<item value="NasruModule1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="hii"/>
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="wizardPage">
+		<list key="groupId">
+			<item value="Testing_maven"/>
+			<item value="dubai"/>
+			<item value="nasruddinmohammadacademy"/>
+			<item value="Introduction"/>
+			<item value="s9_practise"/>
+			<item value="S9_TrucksAutomationPractise"/>
+			<item value="S9_Trucks Automation Practise"/>
+			<item value="Flipkart"/>
+			<item value="practise_project"/>
+			<item value="eServicePro"/>
+			<item value="rahulshettyacedamy"/>
+			<item value="NasruddinPractise"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="Testing_1"/>
+			<item value="dubai"/>
+			<item value="selenium-java"/>
+			<item value="s9_practise"/>
+			<item value="Selenium_java"/>
+			<item value="javaSelenium"/>
+			<item value="Selenium_JAVA"/>
+			<item value="Selenium-Java"/>
+			<item value="Selenium-java"/>
+			<item value="Selinium-Java"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="/Users/hss/eclipse-workspace/CN_sheet"/>
+			<item value="/Users/hss/Documents/Projects/rta/rta"/>
+			<item value="/Users/hss/eclipse-workspace"/>
+			<item value="/Users/hss/Desktop/RTA"/>
+			<item value="/Users/hss/rta"/>
+			<item value="/Users/hss/Documents/Master Hardwinbooks/hardwinbooks_test_automation"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="/Users/hss/eclipse-workspace/SeleniumFrameworkDesign/src/main/java/rahulshettyacademy/pageobjects/ConfirmationPage.java"/>
+			<item value="/Users/hss/eclipse-workspace/ui-automation"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

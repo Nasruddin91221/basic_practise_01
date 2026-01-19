@@ -1,0 +1,1082 @@
+[INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh
+sos
+Rasoo 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh
+sos
+Rasoo 
+ [INFO] [TruckPages] [saveTruck] navigated to add truck page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh
+sos
+Rasoo 
+ [INFO] [TruckPages] [saveTruck] navigated to add truck page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh
+sos
+Rasoo 
+ [INFO] [TruckPages] [saveTruck] navigated to add truck page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectTruck] navigated to trucks page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [TruckPages] [addTrucks] navigated to add truck page Trucks Add 
+ [INFO] [TruckPages] [addTrucksCategory] truck categry opensFullTruck
+Half Truck
+Open Truck
+Closed TRuck
+lowbeded truck
+highbeded truck
+mini truck
+Tanker truck
+Fuel truck
+logging truck
+Dump truck
+Military truck
+tanker truck
+tanker truck fuel and any other drug related liquids
+material transport truck
+NewNewTruck
+Fullloadtruck
+open
+Loadtruck
+Mini open truck
+halftruck
+fulland truck
+AC truck
+mini AC
+mini oil tank 
+ [INFO] [TruckPages] [addTrucksType] truck type opens38 Tons
+1500 Kgs 
+ [INFO] [TruckPages] [addTrucksOwner] truck owner opensNasruddin
+Shaik ASHRAF
+Naeem
+Shabazz
+Sabeer
+Rabbani
+Muhammed
+Ramesh
+sos
+Rasoo 
+ [INFO] [TruckPages] [saveTruck] navigated to add truck page http://staging.s9trucks.com/admin/trucks 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addTrucksType] truck type opensSelect truck
+ABC45EFG
+AC
+ABC04EFG
+ABC10EFG
+apsrt123
+spa1234
+DL09QW9002
+TN33
+hgfhgfdd4433546 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addTrucksType] truck type opensSelect truck
+ABC45EFG
+AC
+ABC04EFG
+ABC10EFG
+apsrt123
+spa1234
+DL09QW9002
+TN33
+hgfhgfdd4433546 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addMobileNo] code number generated Code: 121979 
+ [INFO] [DriversPages] [addMobileNo] code number generated after trim121979 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addMobileNo] code number generated Code: 402894 
+ [INFO] [DriversPages] [addMobileNo] code number generated after trim402894 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addMobileNo] code number generated Code: 167961 
+ [INFO] [DriversPages] [addMobileNo] code number generated after trim167961 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addMobileNo] code number generated Code: 132156 
+ [INFO] [DriversPages] [addMobileNo] code number generated after trim132156 
+ [INFO] [BaseTest] [setupDriver1]  chrome open  
+ [INFO] [BaseTest] [beforeMethodMethod] window maximise 
+ [INFO] [LoginPages] [adminLogin] navigated to dashboard http://staging.s9trucks.com/admin/dashboard 
+ [INFO] [DashboardPages] [selectDrivers] navigated to trucks page http://staging.s9trucks.com/admin/drivers 
+ [INFO] [DriversPages] [addDrivers] navigated to add driver page Driver Profile 
+ [INFO] [DriversPages] [addMobileNo] code number generated Code: 315760 
+ [INFO] [DriversPages] [addMobileNo] code number generated after trim315760 
+ [INFO] [DriversPages] [addTrucksType] truck type opensSelect truck
+ABC45EFG
+AC
+ABC04EFG
+ABC10EFG
+apsrt123
+spa1234
+DL09QW9002
+TN33
+hgfhgfdd4433546 
+ [INFO] [DriversPages] [saveDriver] navigated to add driver page http://staging.s9trucks.com/admin/drivers 
+ 

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;main.functionalLogin&apos; to &apos;functional_Login&apos;&#x0A;- Original project: &apos;eServicePro&apos;&#x0A;- Original element: &apos;main.functionalLogin&apos;&#x0A;- Renamed element: &apos;main.functional_Login&apos;&#x0A;- Update references to refactored element&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;functionalLogin&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src=/optional=/true=/=/maven.pomderived=/true=/&lt;main{functionalLogin.java[functionalLogin" matchStrategy="1" name="functional_Login" qualified="false" references="true" similarDeclarations="false" stamp="1705921790056" textual="false" version="1.0"/>
+</session>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="LoanDepartmant" parallel="tests" thread-count="10">
+<listeners>
+<listener class-name="test.Listeners"/>
+</listeners>
+  <test name="HomeLoan" parallel="classes" thread-count="3">
+  <parameter name="URL" value="Homeloan.com"/>
+  <parameter name="APIKey/usrname" value="123456"/>
+    <classes>
+      <class name="test.class_1"/>
+      <class name="test.class_2"/>
+      <class name="test.class_4"/>
+    </classes>
+  </test> 
+     <test name="carLoan">
+     <parameter name="URL" value="Carloan.com"/>
+     
+    <classes>
+      <class name="test.class_3">
+      <methods>
+      <exclude name="Mobile.*"/>
+      </methods>
+      </class> 
+    </classes>
+    </test> 
+</suite> 

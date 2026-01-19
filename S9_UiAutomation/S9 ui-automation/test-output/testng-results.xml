@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[navigated to dashboardhttp://staging.s9trucks.com/admin/dashboard]]>
+    </line>
+    <line>
+      <![CDATA[navigated to dashboard]]>
+    </line>
+    <line>
+      <![CDATA[navigated to trucks pagehttp://staging.s9trucks.com/admin/drivers]]>
+    </line>
+    <line>
+      <![CDATA[navigated to truck page]]>
+    </line>
+    <line>
+      <![CDATA[navigated to add driver pageDriver Profile]]>
+    </line>
+    <line>
+      <![CDATA[driver created sucessfully]]>
+    </line>
+    <line>
+      <![CDATA[Driver mobile  added]]>
+    </line>
+    <line>
+      <![CDATA[Driver details  added]]>
+    </line>
+    <line>
+      <![CDATA[Truck type selected]]>
+    </line>
+    <line>
+      <![CDATA[Driver image uploaded]]>
+    </line>
+    <line>
+      <![CDATA[navigated to add driver pagehttp://staging.s9trucks.com/admin/drivers]]>
+    </line>
+    <line>
+      <![CDATA[Driver saved sucessfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2024-03-01T04:57:26 IST" name="Default suite" finished-at="2024-03-01T05:00:14 IST" duration-ms="167827">
+    <groups>
+    </groups>
+    <test started-at="2024-03-01T04:57:26 IST" name="Default test" finished-at="2024-03-01T05:00:14 IST" duration-ms="167827">
+      <class name="functional.drivers.scripts.Driver001_Create_Driver">
+        <test-method is-config="true" signature="beforeTestMethod()[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c]" started-at="2024-03-01T04:57:26 IST" name="beforeTestMethod" finished-at="2024-03-01T04:57:26 IST" duration-ms="419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTestMethod -->
+        <test-method is-config="true" signature="beforeMethodMethod(java.lang.String,java.lang.reflect.Method)[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c]" started-at="2024-03-01T04:57:26 IST" name="beforeMethodMethod" finished-at="2024-03-01T04:57:50 IST" duration-ms="24200" status="PASS">
+          <params>
+            <param index="0">
+              <value is-null="true"/>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[public void functional.drivers.scripts.Driver001_Create_Driver.truckCreate() throws java.io.IOException,java.lang.InterruptedException,java.awt.AWTException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethodMethod -->
+        <test-method signature="truckCreate()[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c]" started-at="2024-03-01T04:57:50 IST" name="truckCreate" finished-at="2024-03-01T05:00:12 IST" duration-ms="141809" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[navigated to dashboardhttp://staging.s9trucks.com/admin/dashboard]]>
+            </line>
+            <line>
+              <![CDATA[navigated to dashboard]]>
+            </line>
+            <line>
+              <![CDATA[navigated to trucks pagehttp://staging.s9trucks.com/admin/drivers]]>
+            </line>
+            <line>
+              <![CDATA[navigated to truck page]]>
+            </line>
+            <line>
+              <![CDATA[navigated to add driver pageDriver Profile]]>
+            </line>
+            <line>
+              <![CDATA[driver created sucessfully]]>
+            </line>
+            <line>
+              <![CDATA[Driver mobile  added]]>
+            </line>
+            <line>
+              <![CDATA[Driver details  added]]>
+            </line>
+            <line>
+              <![CDATA[Truck type selected]]>
+            </line>
+            <line>
+              <![CDATA[Driver image uploaded]]>
+            </line>
+            <line>
+              <![CDATA[navigated to add driver pagehttp://staging.s9trucks.com/admin/drivers]]>
+            </line>
+            <line>
+              <![CDATA[Driver saved sucessfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- truckCreate -->
+        <test-method is-config="true" signature="afterMethodMethod(org.testng.ITestResult)[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c]" started-at="2024-03-01T05:00:12 IST" name="afterMethodMethod" finished-at="2024-03-01T05:00:13 IST" duration-ms="660" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=truckCreate status=SUCCESS method=Driver001_Create_Driver.truckCreate()[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c] output=navigated to dashboardhttp://staging.s9trucks.com/admin/dashboard]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethodMethod -->
+        <test-method is-config="true" signature="afterTestMethod()[pri:0, instance:functional.drivers.scripts.Driver001_Create_Driver@5ab9e72c]" started-at="2024-03-01T05:00:13 IST" name="afterTestMethod" finished-at="2024-03-01T05:00:14 IST" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTestMethod -->
+      </class> <!-- functional.drivers.scripts.Driver001_Create_Driver -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

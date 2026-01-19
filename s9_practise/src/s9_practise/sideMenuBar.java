@@ -1,0 +1,247 @@
+package s9_practise;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.Assert;
+
+public class sideMenuBar {
+
+	public static void main(String[] args) throws InterruptedException {
+		// TODO Auto-generated method stub
+		
+		ChromeDriver driver = new ChromeDriver();
+		driver.manage().window().maximize();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+		driver.get("http://staging.s9trucks.com/admin/login");
+		driver.findElement(By.xpath("//input[@id='mat-input-0']")).sendKeys("admin");
+		driver.findElement(By.xpath("//input[@id='mat-input-1']")).sendKeys("Admin@123");
+		driver.findElement(By.xpath("//button[normalize-space()='Login']")).click();
+		System.out.println("Login Successfully Done and Land on DashBoard");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//div[@class='d-flex w-100 justify-content-center align-items-center']")).click();
+		System.out.println("Switch to Trucks Successfully Done");
+		driver.findElement(By.xpath("//a[@routerlink='/admin/trucks']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(2000);
+		driver.findElement(By.xpath("//div[@class='d-flex w-100 justify-content-center align-items-center']")).click();
+		Thread.sleep(2000);
+		driver.findElement(By.xpath("//a[@routerlink='/admin/truck-category']")).click();
+		System.out.println("Switch to Trucks Category Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(2000);
+		driver.findElement(By.xpath("//div[@class='d-flex w-100 justify-content-center align-items-center']")).click();
+		Thread.sleep(2000);
+		driver.findElement(By.xpath("//a[@routerlink='/admin/truck-type']")).click();
+		System.out.println("Switch to Truck Type Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Loads']")).click();
+		System.out.println("Switch to Loads Successfully Done");
+		Thread.sleep(3000);
+		System.out.println(driver
+				.findElement(
+						By.cssSelector("button[class='button buttonBlue fixed-btn ng-star-inserted disabled-button']"))
+				.isEnabled());
+		System.out.println(driver
+				.findElement(
+						By.cssSelector("button[class='button buttonBlue fixed-btn ng-star-inserted disabled-button']"))
+				.getAttribute("style"));
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		if (false) {
+			System.out.println("It's dissabled ");
+			Assert.assertTrue(true);
+		} else {
+			driver.findElement(By.xpath("//img[@class='editimg']")).click();
+			Thread.sleep(5000);
+			driver.findElement(By.cssSelector("#mat-select-24")).click();
+			Thread.sleep(2000);
+			driver.findElement(By.cssSelector("mat-option[id='mat-option-118'] span[class='mat-option-text']")).click();
+			Thread.sleep(2000);
+			driver.findElement(By.cssSelector("#mat-chip-list-input-0")).sendKeys("Metal1");
+			Thread.sleep(2000);
+			driver.findElement(By.xpath("//button[normalize-space()='Submit']")).click();
+
+		}
+
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Drivers']")).click();
+		System.out.println("Switch to Drivers Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Not Verified']")).click();
+		System.out.println("Switch to Not Verified Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Available']")).click();
+		System.out.println("Switch to Available Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Allocated']")).click();
+		System.out.println("Switch to Allocated Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Rejected']")).click();
+		System.out.println("Switch to Rejected Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='All']")).click();
+		System.out.println("Switch to All Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Mapping']")).click();
+		System.out.println("Switch to Mapping Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Tax']")).click();
+		System.out.println("Switch to Tax module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Customer']")).click();
+		System.out.println("Switch to Customer screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Driver']")).click();
+		System.out.println("Switch to Driver screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Exempted']")).click();
+		System.out.println("Switch to Exempted screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='S9']")).click();
+		System.out.println("Switch to S9 screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='GPS Type']")).click();
+		System.out.println("Switch to Tax module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='GPS']")).click();
+		System.out.println("Switch to GPS module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Auto Generated Devices']")).click();
+		System.out.println("Switch to Auto Generated Devices page Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Documents']")).click();
+		System.out.println("Switch to Documents module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Add']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Trips']")).click();
+		System.out.println("Switch to Trips module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Live Trips']")).click();
+		System.out.println("Switch to Live Trips screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Completed']")).click();
+		System.out.println("Switch to Trips module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Cancelled']")).click();
+		System.out.println("Switch to Cancelled Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Quotes']")).click();
+		System.out.println("Switch to Quotes Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Work Orders']")).click();
+		System.out.println("Switch to Work Orders module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//button[normalize-space()='Work Order']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//img[@class='close-icons']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Completed']")).click();
+		System.out.println("Switch to Completed Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Cancelled']")).click();
+		System.out.println("Switch to Cancelled Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Payments']")).click();
+		System.out.println("Switch to Payments module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Failed']")).click();
+		System.out.println("Switch to Failed Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Reports']")).click();
+		System.out.println("Switch to Reports module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Advanced Search']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Close']")).click();
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='To Do']")).click();
+		System.out.println("Switch to Quotes Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Quotes']")).click();
+		System.out.println("Switch to Quotes Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Trips']")).click();
+		System.out.println("Switch to Trips Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Payments']")).click();
+		System.out.println("Switch to Payments Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[contains(text(),'Trucks')]")).click();
+		System.out.println("Switch to Trucks Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Drivers']")).click();
+		System.out.println("Switch to Drivers Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Orders']")).click();
+		System.out.println("Switch to Orders Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Corporate Customers']")).click();
+		System.out.println("Switch to Corporate Customers Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Transporter']")).click();
+		System.out.println("Switch to Transporter Screen  Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Work Orders']")).click();
+		System.out.println("Switch to Work Orders Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Track']")).click();
+		System.out.println("Switch to Track module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Users']")).click();
+		System.out.println("Switch to Users module Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Truck Owners']")).click();
+		System.out.println("Switch to Truck Owners Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Driver']")).click();
+		System.out.println("Switch to Driver Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Admin']")).click();
+		System.out.println("Switch to Admin Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='S9 Employees']")).click();
+		System.out.println("Switch to S9 Employees Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//a[normalize-space()='Customers']")).click();
+		System.out.println("Switch to Customers Screen Successfully Done");
+		Thread.sleep(3000);
+		driver.findElement(By.xpath("//h2[normalize-space()='Web Pages']")).click();
+		System.out.println("Switch to Web Pages module Successfully Done");
+		driver.findElement(By.xpath("//h2[normalize-space()='Dashboard']")).click();
+		System.out.println("Switch to DashBoard Successfully Done");
+
+	}
+
+}
